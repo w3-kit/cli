@@ -1,8 +1,8 @@
 import { Marked } from "marked";
-import TerminalRenderer from "marked-terminal";
+import { markedTerminal } from "marked-terminal";
 import chalk from "chalk";
 
-const marked = new Marked(TerminalRenderer);
+const marked = new Marked(markedTerminal());
 
 export function renderLearnContent(markdown: string): string {
   const rendered = marked.parse(markdown);
