@@ -24,7 +24,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@w3-kit/registry": "^0.2.0",
+    "@w3-kit/registry": "^0.3.0",
     "chalk": "^6.0.0",
     "commander": "^15.0.0",
     "marked": "^18.0.11",
